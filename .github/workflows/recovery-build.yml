@@ -2,7 +2,7 @@ name: Temporary MassaFF Lab APK recovery
 
 on:
   schedule:
-    - cron: "57 18 * * *"
+    - cron: "0 19 * * *"
 
 permissions:
   contents: read
